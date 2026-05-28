@@ -1,0 +1,9 @@
+In this assignment, I worked on a shopping dataset using Python and the Pandas library. First, I loaded the CSV dataset into a Pandas DataFrame and explored the dataset using functions like head(), tail(), shape, columns, and info() to understand the structure of the data.
+
+After exploring the dataset, I checked for missing values using isnull().sum() and handled them by filling missing numerical values with the mean and replacing missing categorical values with suitable text values. This helped in improving the quality of the dataset.
+
+Next, I performed several basic data operations such as selecting important columns and filtering rows based on specific conditions. I also identified and removed duplicate records from the dataset to make the data cleaner and more accurate.
+
+To demonstrate data transformation, I created a new derived column named total_amount using existing columns from the dataset. Finally, I saved the cleaned dataset into a new CSV file named cleaned_shopping_dataset.csv.
+
+Through this assignment, I learned the basics of data exploration, cleaning, filtering, and manipulation using Pandas in Python.
